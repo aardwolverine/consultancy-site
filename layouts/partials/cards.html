@@ -1,0 +1,45 @@
+{{/* Resolve the section page and collect its child pages, then filter out unlisted pages */}}
+{{ $sectionPage := .Site.GetPage "section" (cond .IsHome "services" .Section) }}
+{{ $posts := cond $sectionPage (where $sectionPage.Pages ".Params.unlisted" "ne" true) (slice) }}
+{{ $paginator := .Paginate $posts }}
+
+<div class="cards" id="results">
+    {{ range $paginator.Pages }}
+        <div class="card h-entry">
+            <a href="{{ .Permalink }}" class="u-url">
+                {{ with .Params.image }}
+                    <img src="{{ . }}" alt="{{ $.Title }}" class="u-photo">
+                {{ else }}
+                    {{ partial "randImage" . }}
+                {{ end }}
+                <div class="text">
+                    <h2 class="p-name">{{ .Title }}</h2>
+                    <p class="small">
+                        {{ if .Summary }}{{ .Summary }}{{ else }}{{ .Content | plainify | truncate 160 }}{{ end }}
+                    </p>
+                </div>
+            </a>
+        </div>
+    {{ end }}
+</div>
+
+<!-- Pagination links -->
+{{ if gt $paginator.TotalPages 1 }}
+    <div class="pagination">
+        {{ if $paginator.HasPrev }}
+            <a href="{{ $paginator.Prev.URL }}">before</a>
+        {{ else }}
+            <p></p>
+        {{ end }}
+        <div class="pages">
+            {{ range $paginator.Pagers }}
+                <a href="{{ .URL }}"{{ if eq . $paginator }} class="active"{{ end }}>{{ .PageNumber }}</a>
+            {{ end }}
+        </div>
+        {{ if $paginator.HasNext }}
+            <a href="{{ $paginator.Next.URL }}">more</a>
+        {{ else }}
+            <p></p>
+        {{ end }}
+    </div>
+{{ end }}
