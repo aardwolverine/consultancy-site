@@ -2,6 +2,7 @@ publishDir = "docs"
 # baseURL = 'https://aardwolverine.github.io/consultancy-site'
 baseURL = 'https://acadsys.com.au'
 languageCode = 'en-us'
+enableGitInfo = true
 
 title = "Academic Systems Consulting"
 theme = "quint"
@@ -22,12 +23,13 @@ theme = "quint"
   [markup.goldmark.renderer]
     unsafe = true
 
+[pagination]
+  pagerSize = 8
+
 [sitemap]
   changeFreq = 'weekly'
   priority = 0.5
   filename = 'sitemap.xml'
-
-enableGitIbfo = true
 
 [frontmatter]
   lastmod = ['lastmod', ':git', 'publishDate', 'date']
