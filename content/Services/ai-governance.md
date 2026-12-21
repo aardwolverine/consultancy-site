@@ -1,6 +1,6 @@
 +++
 title = "AI & Data Governance Support"
-image = "images/copilot.jpg"
+image = "images/ai-governance.jpg"
 weight = 7
 description = "Risk-based support for smaller higher education and VET providers preparing AI and data governance policies and protocols: assess AI risks, set practical rules for staff and students, protect student data, and train your team to follow them."
 summary = "AI and data governance for smaller providers: assess the risks, prepare right-sized policies and protocols, and train your staff to use tools like Copilot safely."

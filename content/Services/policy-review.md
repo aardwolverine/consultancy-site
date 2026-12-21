@@ -1,7 +1,7 @@
 +++
 title = "Policy & Risk Review"
 aliases = ["/services/policy/"]
-image = "images/survey.jpg"
+image = "images/policy-risk.jpg"
 weight = 6
 description = "In-depth reviews of policies and procedures against the standards that apply to your provider, and against what actually happens in practice. We identify compliance gaps and operational risks, then help you close them."
 summary = "In-depth policy and risk reviews for higher education: test policies against the standards and against practice, close compliance gaps and keep your policy framework current."
