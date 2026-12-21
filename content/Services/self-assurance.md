@@ -1,5 +1,5 @@
 +++
-title = "TEQSA Self-Assurance Report"
+title = "TEQSA Self-Assurance"
 image = "images/analysis.jpg"
 weight = 1
 description = "Guidance for smaller higher education providers preparing TEQSA course accreditation and renewal applications. We work with your Academic Board to build the evidence and self-assurance report."

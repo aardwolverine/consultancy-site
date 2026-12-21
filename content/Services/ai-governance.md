@@ -1,5 +1,5 @@
 +++
-title = "AI & Data Governance Support"
+title = "AI & Data Governance"
 image = "images/ai-governance.jpg"
 weight = 7
 description = "Risk-based support for smaller higher education and VET providers preparing AI and data governance policies and protocols: assess AI risks, set practical rules for staff and students, protect student data, and train your team to follow them."

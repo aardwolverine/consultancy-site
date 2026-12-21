@@ -1,5 +1,5 @@
 +++
-title = "Student Evaluation Surveys"
+title = "Student Evaluations"
 aliases = ["/services/students/"]
 weight = 4
 image = "images/student.jpg"
